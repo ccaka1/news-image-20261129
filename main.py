@@ -8,6 +8,9 @@ self-contained program: it decodes the image and writes it to
 
 Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output:
   mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py
+
+Entry: news-image-20261129, repo ccaka1/news-image-20261129.
+Image: 1024x1024 PNG, 133293 bytes, sha256 439ac7623b004be810f329418e34fc8ed083c830c3955d161b558bb881494cd5.
 """
 import base64
 import os
@@ -2357,6 +2360,7 @@ IMAGE_B64 = (
 )
 
 def main():
+    # Write the embedded 29 Nov 2026 news image to /output/entry.png.
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
     dst = out_dir / "entry.png"
